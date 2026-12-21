@@ -731,3 +731,9 @@ main {
 .area-description { margin: 0; flex: 1; color: var(--color-text-secondary); font-size: 0.9rem; }
 .area-count { font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-text-muted); }
 .breadcrumb, .area-guide { margin: 1.5rem 0 0; font-size: 0.875rem; color: var(--color-text-secondary); }
+
+/* Used by -- public projects that install the extensions (DuckDB area page) */
+.used-by-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.used-by-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 0.6rem; }
+.used-by-list a { font-weight: 600; }
+.used-by-what { font-size: 0.88rem; color: var(--color-text-secondary); }

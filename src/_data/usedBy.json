@@ -1,0 +1,18 @@
+{
+  "asOf": "2026-12-21",
+  "counts": { "projects": 25, "tools": 12, "dataProjects": 9, "learning": 4 },
+  "tools": [
+    { "name": "datacontract-cli", "repo": "datacontract/datacontract-cli", "what": "Data contract testing; reads XML sources", "extensions": ["webbed"] },
+    { "name": "etlx", "repo": "realdatadriven/etlx", "what": "ETL / ELT framework powered by DuckDB", "extensions": ["webbed", "yaml"] },
+    { "name": "fm-lab", "repo": "marcel-more/fm-lab", "what": "Agentic FileMaker development toolkit", "extensions": ["webbed"] },
+    { "name": "BenchBox", "repo": "BenchBox-dev/benchbox", "what": "Benchmarking toolbox; reads TPC-DI XML", "extensions": ["webbed"] },
+    { "name": "bendrucker/claude", "repo": "bendrucker/claude", "what": "Claude Code plugins", "extensions": ["markdown", "yaml"] },
+    { "name": "duckdb-magic", "repo": "carlopi/duckdb-magic", "what": "DuckDB extension: file type detection", "extensions": ["webbed", "yaml"] },
+    { "name": "claude-skills", "repo": "revenantworks/claude-skills", "what": "Agent Skills for Claude", "extensions": ["yaml"] },
+    { "name": "copilot-show", "repo": "apstndb/copilot-show", "what": "GitHub Copilot skill for session logs", "extensions": ["yaml"] },
+    { "name": "ai-friendly-tools", "repo": "agentic-dev-io/ai-friendly-tools", "what": "Command-line tools for AI agents", "extensions": ["webbed"] },
+    { "name": "duck-shard", "repo": "ak--47/duck-shard", "what": "Splitting and joining files with DuckDB", "extensions": ["webbed"] },
+    { "name": "pollis", "repo": "saragga/pollis", "what": "Desktop environment for statistical modelling", "extensions": ["webbed"] },
+    { "name": "duckfn-quantstats", "repo": "shijianjs/duckfn-quantstats", "what": "DuckDB extension: portfolio statistics", "extensions": ["webbed"] }
+  ]
+}

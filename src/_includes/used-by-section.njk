@@ -1,0 +1,18 @@
+{# Used by -- public projects outside this site's own repos that install the extensions. Data: src/_data/usedBy.json, refreshed monthly. #}
+{% if usedBy and usedBy.tools.length %}
+<section class="category used-by" id="used-by">
+  <header class="category-header">
+    <h2>Used by</h2>
+    <p>Public projects that install these extensions, found by a GitHub code search on {{ usedBy.asOf }}: {{ usedBy.counts.projects }} projects in all. The {{ usedBy.counts.tools }} tools and libraries are below; {{ usedBy.counts.dataProjects }} data projects and {{ usedBy.counts.learning }} courses or demos are counted but not named. Private use does not show in a code search, so this is a lower bound.</p>
+  </header>
+  <ul class="used-by-list">
+    {% for t in usedBy.tools %}
+    <li>
+      <a href="https://github.com/{{ t.repo }}">{{ t.name }}</a>
+      <span class="used-by-what">{{ t.what }}</span>
+      {% for e in t.extensions %}<code class="ext-chip">{{ e }}</code>{% endfor %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

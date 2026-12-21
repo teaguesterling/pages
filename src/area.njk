@@ -18,3 +18,4 @@ eleventyComputed:
   {% include "category-section.njk" %}
   {% if loop.first and area.composition %}{% include "composition-section.njk" %}{% endif %}
 {% endfor %}
+{% if area.key == "duckdb" %}{% include "used-by-section.njk" %}{% endif %}
